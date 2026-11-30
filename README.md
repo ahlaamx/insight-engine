@@ -6,5 +6,5 @@ Run `python engine.py` (Python 3.8+), then open `dashboard.html`. The dashboard 
 ## Product opportunities
 Investigate search relevance and persistent filters; prototype guided onboarding; test performance with measured latency; clarify privacy controls; evaluate reporting and export needs. Validate with real interviews before prioritizing. Counts are synthetic and keyword coverage is limited (e.g. inflections can be missed).
 
-## LinkedIn description
+## Project description
 Built a local evidence-linked product feedback analysis prototype using Python and rule-based NLP. Classified synthetic feedback into multiple themes, preserved traceable evidence, and created a browser-based research explorer. Documented limitations and validation tests. Designed as a foundation for future LLM-assisted qualitative research.
