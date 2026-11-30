@@ -1,0 +1,178 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Insight Engine</title><style>body{font:16px system-ui;background:#f4f2f9;color:#29243c;margin:0}main{max-width:900px;margin:auto;padding:30px}header{background:#302450;color:white;padding:28px;border-radius:16px}input,select{padding:12px;margin:16px 8px 16px 0;border:1px solid #ccc;border-radius:8px}article{background:white;border-radius:12px;padding:20px;margin:12px 0}small{color:#74658e}blockquote{border-left:3px solid #8067b4;margin:12px 0;padding:8px 14px}</style><main><header><small style="color:#ddd">PRODUCT RESEARCH / SYNTHETIC DATA</small><h1>Insight Engine</h1><p>Evidence-linked feedback explorer · 30 records · Rule-based NLP</p></header><input id="q" placeholder="Search evidence"><select id="theme"><option value="">All themes</option></select><div id="out"></div><p>Theme mentions overlap. Frequency does not establish priority or sentiment.</p></main><script>const data=[
+  {
+    "theme": "Reporting",
+    "mentions": 9,
+    "evidence": [
+      {
+        "id": "F003",
+        "quote": "The dashboard is slow when loading."
+      },
+      {
+        "id": "F004",
+        "quote": "I need to export a report for my manager."
+      },
+      {
+        "id": "F009",
+        "quote": "Please add weekly report export."
+      },
+      {
+        "id": "F013",
+        "quote": "The dashboard metrics are hard to understand."
+      },
+      {
+        "id": "F017",
+        "quote": "I want to export the dashboard."
+      },
+      {
+        "id": "F020",
+        "quote": "I cannot find the export button."
+      },
+      {
+        "id": "F025",
+        "quote": "I need a report with monthly metrics."
+      },
+      {
+        "id": "F028",
+        "quote": "The dashboard is useful for weekly reporting."
+      },
+      {
+        "id": "F029",
+        "quote": "The app can crash when I open a report."
+      }
+    ]
+  },
+  {
+    "theme": "Search",
+    "mentions": 8,
+    "evidence": [
+      {
+        "id": "F002",
+        "quote": "Search results do not match my query."
+      },
+      {
+        "id": "F007",
+        "quote": "I cannot find old records using search."
+      },
+      {
+        "id": "F011",
+        "quote": "The filter resets after every search."
+      },
+      {
+        "id": "F014",
+        "quote": "Search is useful but needs better filters."
+      },
+      {
+        "id": "F020",
+        "quote": "I cannot find the export button."
+      },
+      {
+        "id": "F021",
+        "quote": "The search results are slow."
+      },
+      {
+        "id": "F026",
+        "quote": "The privacy settings are difficult to find."
+      },
+      {
+        "id": "F027",
+        "quote": "Search filters should persist."
+      }
+    ]
+  },
+  {
+    "theme": "Onboarding",
+    "mentions": 6,
+    "evidence": [
+      {
+        "id": "F001",
+        "quote": "The setup instructions are unclear."
+      },
+      {
+        "id": "F006",
+        "quote": "Onboarding needs a guided checklist."
+      },
+      {
+        "id": "F012",
+        "quote": "I did not know where to start."
+      },
+      {
+        "id": "F015",
+        "quote": "Setup took too long."
+      },
+      {
+        "id": "F019",
+        "quote": "The onboarding instructions helped me."
+      },
+      {
+        "id": "F024",
+        "quote": "Please simplify the setup."
+      }
+    ]
+  },
+  {
+    "theme": "Performance",
+    "mentions": 6,
+    "evidence": [
+      {
+        "id": "F003",
+        "quote": "The dashboard is slow when loading."
+      },
+      {
+        "id": "F008",
+        "quote": "The page freezes during loading."
+      },
+      {
+        "id": "F016",
+        "quote": "The app is slow on mobile."
+      },
+      {
+        "id": "F021",
+        "quote": "The search results are slow."
+      },
+      {
+        "id": "F023",
+        "quote": "The loading screen should show progress."
+      },
+      {
+        "id": "F029",
+        "quote": "The app can crash when I open a report."
+      }
+    ]
+  },
+  {
+    "theme": "Other",
+    "mentions": 3,
+    "evidence": [
+      {
+        "id": "F005",
+        "quote": "The app asks for unnecessary permissions."
+      },
+      {
+        "id": "F022",
+        "quote": "I like the overall layout."
+      },
+      {
+        "id": "F030",
+        "quote": "The colors are pleasant."
+      }
+    ]
+  },
+  {
+    "theme": "Trust",
+    "mentions": 3,
+    "evidence": [
+      {
+        "id": "F010",
+        "quote": "Explain the privacy policy in plain language."
+      },
+      {
+        "id": "F018",
+        "quote": "I trust the app more when security is explained."
+      },
+      {
+        "id": "F026",
+        "quote": "The privacy settings are difficult to find."
+      }
+    ]
+  }
+];for(const t of data){let o=document.createElement('option');o.textContent=t.theme;theme.append(o)}function draw(){out.replaceChildren();for(const t of data){if(theme.value&&theme.value!==t.theme)continue;let ev=t.evidence.filter(e=>e.quote.toLowerCase().includes(q.value.toLowerCase()));if(!ev.length)continue;let a=document.createElement('article');let h=document.createElement('h2');h.textContent=t.theme+' · '+ev.length+' mentions';a.append(h);for(const e of ev){let b=document.createElement('blockquote');b.textContent=e.id+' — '+e.quote;a.append(b)}out.append(a)}}q.oninput=theme.onchange=draw;draw()</script>

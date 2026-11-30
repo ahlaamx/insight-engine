@@ -1,0 +1,122 @@
+[
+  {
+    "id": "F001",
+    "text": "The setup instructions are unclear."
+  },
+  {
+    "id": "F002",
+    "text": "Search results do not match my query."
+  },
+  {
+    "id": "F003",
+    "text": "The dashboard is slow when loading."
+  },
+  {
+    "id": "F004",
+    "text": "I need to export a report for my manager."
+  },
+  {
+    "id": "F005",
+    "text": "The app asks for unnecessary permissions."
+  },
+  {
+    "id": "F006",
+    "text": "Onboarding needs a guided checklist."
+  },
+  {
+    "id": "F007",
+    "text": "I cannot find old records using search."
+  },
+  {
+    "id": "F008",
+    "text": "The page freezes during loading."
+  },
+  {
+    "id": "F009",
+    "text": "Please add weekly report export."
+  },
+  {
+    "id": "F010",
+    "text": "Explain the privacy policy in plain language."
+  },
+  {
+    "id": "F011",
+    "text": "The filter resets after every search."
+  },
+  {
+    "id": "F012",
+    "text": "I did not know where to start."
+  },
+  {
+    "id": "F013",
+    "text": "The dashboard metrics are hard to understand."
+  },
+  {
+    "id": "F014",
+    "text": "Search is useful but needs better filters."
+  },
+  {
+    "id": "F015",
+    "text": "Setup took too long."
+  },
+  {
+    "id": "F016",
+    "text": "The app is slow on mobile."
+  },
+  {
+    "id": "F017",
+    "text": "I want to export the dashboard."
+  },
+  {
+    "id": "F018",
+    "text": "I trust the app more when security is explained."
+  },
+  {
+    "id": "F019",
+    "text": "The onboarding instructions helped me."
+  },
+  {
+    "id": "F020",
+    "text": "I cannot find the export button."
+  },
+  {
+    "id": "F021",
+    "text": "The search results are slow."
+  },
+  {
+    "id": "F022",
+    "text": "I like the overall layout."
+  },
+  {
+    "id": "F023",
+    "text": "The loading screen should show progress."
+  },
+  {
+    "id": "F024",
+    "text": "Please simplify the setup."
+  },
+  {
+    "id": "F025",
+    "text": "I need a report with monthly metrics."
+  },
+  {
+    "id": "F026",
+    "text": "The privacy settings are difficult to find."
+  },
+  {
+    "id": "F027",
+    "text": "Search filters should persist."
+  },
+  {
+    "id": "F028",
+    "text": "The dashboard is useful for weekly reporting."
+  },
+  {
+    "id": "F029",
+    "text": "The app can crash when I open a report."
+  },
+  {
+    "id": "F030",
+    "text": "The colors are pleasant."
+  }
+]

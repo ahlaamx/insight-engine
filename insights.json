@@ -1,0 +1,178 @@
+[
+  {
+    "theme": "Reporting",
+    "mentions": 9,
+    "evidence": [
+      {
+        "id": "F003",
+        "quote": "The dashboard is slow when loading."
+      },
+      {
+        "id": "F004",
+        "quote": "I need to export a report for my manager."
+      },
+      {
+        "id": "F009",
+        "quote": "Please add weekly report export."
+      },
+      {
+        "id": "F013",
+        "quote": "The dashboard metrics are hard to understand."
+      },
+      {
+        "id": "F017",
+        "quote": "I want to export the dashboard."
+      },
+      {
+        "id": "F020",
+        "quote": "I cannot find the export button."
+      },
+      {
+        "id": "F025",
+        "quote": "I need a report with monthly metrics."
+      },
+      {
+        "id": "F028",
+        "quote": "The dashboard is useful for weekly reporting."
+      },
+      {
+        "id": "F029",
+        "quote": "The app can crash when I open a report."
+      }
+    ]
+  },
+  {
+    "theme": "Search",
+    "mentions": 8,
+    "evidence": [
+      {
+        "id": "F002",
+        "quote": "Search results do not match my query."
+      },
+      {
+        "id": "F007",
+        "quote": "I cannot find old records using search."
+      },
+      {
+        "id": "F011",
+        "quote": "The filter resets after every search."
+      },
+      {
+        "id": "F014",
+        "quote": "Search is useful but needs better filters."
+      },
+      {
+        "id": "F020",
+        "quote": "I cannot find the export button."
+      },
+      {
+        "id": "F021",
+        "quote": "The search results are slow."
+      },
+      {
+        "id": "F026",
+        "quote": "The privacy settings are difficult to find."
+      },
+      {
+        "id": "F027",
+        "quote": "Search filters should persist."
+      }
+    ]
+  },
+  {
+    "theme": "Onboarding",
+    "mentions": 6,
+    "evidence": [
+      {
+        "id": "F001",
+        "quote": "The setup instructions are unclear."
+      },
+      {
+        "id": "F006",
+        "quote": "Onboarding needs a guided checklist."
+      },
+      {
+        "id": "F012",
+        "quote": "I did not know where to start."
+      },
+      {
+        "id": "F015",
+        "quote": "Setup took too long."
+      },
+      {
+        "id": "F019",
+        "quote": "The onboarding instructions helped me."
+      },
+      {
+        "id": "F024",
+        "quote": "Please simplify the setup."
+      }
+    ]
+  },
+  {
+    "theme": "Performance",
+    "mentions": 6,
+    "evidence": [
+      {
+        "id": "F003",
+        "quote": "The dashboard is slow when loading."
+      },
+      {
+        "id": "F008",
+        "quote": "The page freezes during loading."
+      },
+      {
+        "id": "F016",
+        "quote": "The app is slow on mobile."
+      },
+      {
+        "id": "F021",
+        "quote": "The search results are slow."
+      },
+      {
+        "id": "F023",
+        "quote": "The loading screen should show progress."
+      },
+      {
+        "id": "F029",
+        "quote": "The app can crash when I open a report."
+      }
+    ]
+  },
+  {
+    "theme": "Other",
+    "mentions": 3,
+    "evidence": [
+      {
+        "id": "F005",
+        "quote": "The app asks for unnecessary permissions."
+      },
+      {
+        "id": "F022",
+        "quote": "I like the overall layout."
+      },
+      {
+        "id": "F030",
+        "quote": "The colors are pleasant."
+      }
+    ]
+  },
+  {
+    "theme": "Trust",
+    "mentions": 3,
+    "evidence": [
+      {
+        "id": "F010",
+        "quote": "Explain the privacy policy in plain language."
+      },
+      {
+        "id": "F018",
+        "quote": "I trust the app more when security is explained."
+      },
+      {
+        "id": "F026",
+        "quote": "The privacy settings are difficult to find."
+      }
+    ]
+  }
+]
